@@ -76,10 +76,10 @@ const Navbar = () => {
                             <div tabIndex={0} role="button" className="btn m-1 flex items-center gap-5 capitalize"> <Menu /> all categories</div>
                             <ul tabIndex={0} className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
                                 <li><a>Chair</a></li>
-                                <li><a>Pant</a></li>
-                                <li><a>Shirt</a></li>
-                                <li><a>T-Shirt</a></li>
-                                <li><a>T-Shirt</a></li>
+                                <li><a>Sofas & Couches</a></li>
+                                <li><a>Beds</a></li>
+                                <li><a>Tables</a></li>
+                                <li><a>Desks</a></li>
                             </ul>
                         </div>
 
@@ -94,7 +94,7 @@ const Navbar = () => {
 
 
                     <div className="navbar_bottom_right">
-                        <p className="text-sm text-[#636270] font-inter font-normal capitalize">contact: <span className="text-[#272343]">(808)555-0111</span></p>
+                        <p className="text-sm text-[#636270] font-inter font-normal capitalize">contact: <span className="text-[#272343]">(+20)1016144990</span></p>
                     </div>
 
                 </div>

@@ -6,7 +6,7 @@ import Login from "../Pages/Auth/Login/Login";
 import Register from "../Pages/Auth/Register/Register";
 import Error from "../Pages/Error/Error";
 import AuthCheck from "../AuthCheck/AuthCheck";
-// import Footer from "../Components/Footer/Footer";
+import Footer from "../Components/Footer/Footer";
 
 
 
@@ -20,7 +20,7 @@ const MainLayout = () => {
                 <Route path="/" element={
                     <AuthCheck>
                         <Home/>
-                     </AuthCheck>
+                    </AuthCheck>
                 } />
                 <Route path="auth" element={<Auth/>}>
                     <Route path="login" element={<Login/>} />
@@ -31,8 +31,8 @@ const MainLayout = () => {
                 <Route path="*" element={<Error/> } />
             </Routes>
 
-            {/* footer component 
-            <Footer /> */}
+            {/* footer component  */}
+            <Footer />
 
         </BrowserRouter>
 
